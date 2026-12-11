@@ -75,7 +75,7 @@ Sujet_Greentech_S3/
 1. Accès sur la plateforme Power Bi : https://app.powerbi.com/groups/81e83808-ac9b-4203-8a3a-3db1d802066b/list?experience=power-bi
 2. Ouvrir `dpe_maison_25.pbix`.
 3. Si Power BI signale une source introuvable, corriger les chemins des sources dans *Transformer les données* (CSV des DPE et fichier Excel des droits d'accès).
-4. Rapport publié : *lien à ajouter*.
+4. Rapport publié : https://app.powerbi.com/groups/81e83808-ac9b-4203-8a3a-3db1d802066b/reports/d0ccdb13-7451-46a9-be56-21bfe1d88d2c/7abe996201fad38d1517?experience=power-bi
 
 ## Limites connues pour le dashboard
 
