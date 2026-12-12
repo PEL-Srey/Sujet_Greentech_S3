@@ -2,8 +2,6 @@
 
 Rapport Power BI d'analyse des **diagnostics de performance énergétique (DPE) des maisons réalisés en 2025** en France métropolitaine, réalisé pour la société fictive *Greentech Solutions* 
 
-**Auteurs :** Sreynov PELIGAT et Frozan AHMADI
-
 ## Objectif
 
 Aider Greentech Solutions à comprendre le parc de maisons diagnostiquées : où sont-elles, comment sont-elles construites et chauffées, combien coûtent-elles en énergie, et comment deux départements se comparent-ils.
