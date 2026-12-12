@@ -10,8 +10,8 @@ Aider Greentech Solutions à comprendre le parc de maisons diagnostiquées : où
 
 | Élément | Détail |
 |---|---|
-| Source | Diagnostics de performance énergétique publiés par l'ADEME (https://data.ademe.fr/datasets/dpe02neuf et https://data.ademe.fr/datasets/dpe03existant) |
-| Périmètre | Maisons neuves et existantes (logement déjà construite dont le DPE serve à la location, vente ou les travaux) diagnostiquées en 2025, France métropolitaine |
+| Source | Diagnostics de performance énergétique publiés par l'ADEME ( https://data.ademe.fr/datasets/dpe02neuf et https://data.ademe.fr/datasets/dpe03existant ) |
+| Périmètre | Maisons neuves et existantes (logements déjà construits, dont le DPE sert à la location, à la vente ou aux travaux) diagnostiquées en 2025, France métropolitaine  |
 | Volume | 69 320 DPE, 208 colonnes dans le fichier d'origine |
 | Mode | Import dans Power BI Desktop |
 
@@ -61,9 +61,8 @@ Police Arial, fond de page `#F5F7F9`, fond des graphiques `#ECEEF0`. Palette pri
 Sujet_Greentech_S3/
 ├── README.md
 ├── dpe_maison_25.pbix                     Rapport Power BI
-└── docs/
-    ├── Documentation_technique_DPE.docx   Modèle, Power Query, DAX, RLS, performances
-    └── Documentation_fonctionnelle.pdf    Présentation des pages et des usages
+├── Documentation_technique_DPE.docx       Modèle, Power Query, DAX, RLS, performances
+└── Documentation_fonctionnelle.pdf        Présentation des pages et des usages
 ```
 
 ## Utilisation du dashboard
