@@ -59,8 +59,6 @@ Police Arial, fond de page `#F5F7F9`, fond des graphiques `#ECEEF0`. Palette pri
 
 ## Contenu du dépôt
 
-> À adapter selon les fichiers réellement déposés.
-
 ```
 Sujet_Greentech_S3/
 ├── README.md
